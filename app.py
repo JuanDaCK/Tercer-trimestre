@@ -58,7 +58,6 @@ def index():
                 flash('¡Datos registrados exitosamente en PostgreSQL!', 'success')
             else:
                 flash('Error: No se pudo establecer la conexión a la base de datos.', 'danger')
-        
         except psycopg2.Error as e:
             # Muestra un error sí algo falla
             flash(f'Error al insertar datos: {e}', 'danger')
